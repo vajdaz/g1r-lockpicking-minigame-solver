@@ -1,0 +1,24 @@
+wafers:
+- id: 1
+  pos: -2
+  opposite_dir: [5]
+  
+- id: 2
+  pos: -1
+  
+- id: 3
+  pos: 0
+  
+- id: 4
+  pos: 3
+  same_dir: [1]
+  opposite_dir: [2, 3]
+  
+- id: 5
+  pos: -3
+  same_dir: [2]
+  
+- id: 6
+  pos: -1
+  opposite_dir: [5]
+
